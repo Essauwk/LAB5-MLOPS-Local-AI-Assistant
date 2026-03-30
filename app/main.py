@@ -106,7 +106,6 @@ with gr.Blocks(title="Local Coding Assistant") as demo:
     answer_output = gr.Textbox(
         label="Assistant Output",
         lines=18,
-        show_copy_button=True,
     )
 
     check_btn.click(
